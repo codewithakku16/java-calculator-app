@@ -1,2 +1,2 @@
-# java-calculator-app
- Simple Calculator made with Java using If-Else | My First Java Project
+# Java Calculator App
+Made with Java If-Else. Can do + - * / with Divide by Zero handling.
